@@ -1,0 +1,55 @@
+{
+  "phase": "6_validation_only_reliability_robustness",
+  "training_performed": false,
+  "test_set_accessed": false,
+  "checkpoint": "E:\\TrustSkin_AI\\results\\experiment_04_phase5_regularized_efficientnet_b0\\best_checkpoint.pt",
+  "checkpoint_epoch": 30,
+  "validation_directory": "E:\\TrustSkin_AI\\data\\processed\\final_9class_dataset_phase5_grouped_v1\\val",
+  "dataset_classes": [
+    "actinic_keratosis",
+    "basal_cell_carcinoma",
+    "benign_keratosis",
+    "dermatofibroma",
+    "healthy_skin",
+    "melanoma",
+    "monkeypox",
+    "nevus",
+    "vascular_lesion"
+  ],
+  "validation_count": 3872,
+  "conditions": [
+    "original",
+    "brightness",
+    "contrast",
+    "blur",
+    "jpeg",
+    "noise",
+    "saturation",
+    "hue"
+  ],
+  "perturbation_parameters": {
+    "brightness_factor": 0.8,
+    "contrast_factor": 0.8,
+    "blur_radius": 1.0,
+    "jpeg_quality": 65,
+    "noise_std_pixels_0_255": 8.0,
+    "saturation_factor": 0.8,
+    "hue_shift_fraction": 0.025
+  },
+  "selective_thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "elapsed_seconds": 1414.57,
+  "output_directory": "E:\\TrustSkin_AI\\results\\phase6_reliability_robustness_e04",
+  "limitations": [
+    "Validation results are not independent final-test estimates.",
+    "The validation split is image-level; patient/lesion independence is not established.",
+    "Perturbations are controlled synthetic stress tests, not clinical acquisition simulations.",
+    "Grad-CAM is qualitative and does not establish causal explanation or lesion localization.",
+    "Threshold results are descriptive; selecting thresholds based on this validation set can overfit."
+  ]
+}

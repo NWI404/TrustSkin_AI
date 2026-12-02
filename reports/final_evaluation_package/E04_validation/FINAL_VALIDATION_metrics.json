@@ -1,0 +1,249 @@
+{
+  "accuracy": 0.8088842975206612,
+  "balanced_accuracy": 0.846949261343704,
+  "macro_precision": 0.8064387188763265,
+  "macro_recall": 0.846949261343704,
+  "macro_f1": 0.8223120773620962,
+  "weighted_f1": 0.8069751863099756,
+  "macro_roc_auc_ovr": 0.9752545107697769,
+  "micro_roc_auc": 0.9752890450911609,
+  "macro_average_precision": 0.8952782154539061,
+  "micro_average_precision": 0.8831993823796151,
+  "multiclass_brier_score": 0.27899386414170785,
+  "ece_15_bins": 0.04759490661600157,
+  "confidence_intervals": {
+    "accuracy_95ci": [
+      0.7958354855371901,
+      0.8203835227272728
+    ],
+    "macro_f1_95ci": [
+      0.8068807725918843,
+      0.8384130847973643
+    ],
+    "balanced_accuracy_95ci": [
+      0.8317430323042985,
+      0.8631392307886944
+    ],
+    "bootstrap_replicates": 300
+  },
+  "per_class": [
+    {
+      "class": "actinic_keratosis",
+      "precision": 0.6917562724014337,
+      "recall_sensitivity": 0.7782258064516129,
+      "specificity": 0.9762693156732892,
+      "npv": 0.9846924575563596,
+      "f1": 0.7324478178368121,
+      "support": 248,
+      "roc_auc_ovr": 0.9619305436872464,
+      "average_precision": 0.803117055034764,
+      "false_positives": 86,
+      "false_negatives": 55
+    },
+    {
+      "class": "basal_cell_carcinoma",
+      "precision": 0.8488095238095238,
+      "recall_sensitivity": 0.9036755386565273,
+      "specificity": 0.958806357444048,
+      "npv": 0.974934036939314,
+      "f1": 0.8753836709637814,
+      "support": 789,
+      "roc_auc_ovr": 0.9857540862499984,
+      "average_precision": 0.9397841303308409,
+      "false_positives": 127,
+      "false_negatives": 76
+    },
+    {
+      "class": "benign_keratosis",
+      "precision": 0.7821350762527233,
+      "recall_sensitivity": 0.7080867850098619,
+      "specificity": 0.9702823179791976,
+      "npv": 0.9566363902724876,
+      "f1": 0.7432712215320911,
+      "support": 507,
+      "roc_auc_ovr": 0.9474835219263155,
+      "average_precision": 0.8167813967383432,
+      "false_positives": 100,
+      "false_negatives": 148
+    },
+    {
+      "class": "dermatofibroma",
+      "precision": 0.7017543859649122,
+      "recall_sensitivity": 0.7547169811320755,
+      "specificity": 0.9955485729248494,
+      "npv": 0.9965923984272608,
+      "f1": 0.7272727272727273,
+      "support": 53,
+      "roc_auc_ovr": 0.9873818593230471,
+      "average_precision": 0.8002301071943214,
+      "false_positives": 17,
+      "false_negatives": 13
+    },
+    {
+      "class": "healthy_skin",
+      "precision": 0.9493670886075949,
+      "recall_sensitivity": 0.9868421052631579,
+      "specificity": 0.9989462592202318,
+      "npv": 0.9997363564460849,
+      "f1": 0.967741935483871,
+      "support": 76,
+      "roc_auc_ovr": 0.9999792024846099,
+      "average_precision": 0.9989739549325266,
+      "false_positives": 4,
+      "false_negatives": 1
+    },
+    {
+      "class": "melanoma",
+      "precision": 0.8026315789473685,
+      "recall_sensitivity": 0.6853932584269663,
+      "specificity": 0.9496981891348089,
+      "npv": 0.910025706940874,
+      "f1": 0.7393939393939394,
+      "support": 890,
+      "roc_auc_ovr": 0.9364603350439719,
+      "average_precision": 0.8404894811741987,
+      "false_positives": 150,
+      "false_negatives": 280
+    },
+    {
+      "class": "monkeypox",
+      "precision": 0.9873417721518988,
+      "recall_sensitivity": 0.9629629629629629,
+      "specificity": 0.9997362173568979,
+      "npv": 0.9992090693382547,
+      "f1": 0.975,
+      "support": 81,
+      "roc_auc_ovr": 0.9998274014804394,
+      "average_precision": 0.9949233417854817,
+      "false_positives": 1,
+      "false_negatives": 3
+    },
+    {
+      "class": "nevus",
+      "precision": 0.814665592264303,
+      "recall_sensitivity": 0.8611584327086882,
+      "specificity": 0.9147516679021498,
+      "npv": 0.9380463702014443,
+      "f1": 0.8372670807453416,
+      "support": 1174,
+      "roc_auc_ovr": 0.9593515544986948,
+      "average_precision": 0.913645753872181,
+      "false_positives": 230,
+      "false_negatives": 163
+    },
+    {
+      "class": "vascular_lesion",
+      "precision": 0.6794871794871795,
+      "recall_sensitivity": 0.9814814814814815,
+      "specificity": 0.9934520691461498,
+      "npv": 0.9997364259356879,
+      "f1": 0.803030303030303,
+      "support": 54,
+      "roc_auc_ovr": 0.999122092233669,
+      "average_precision": 0.9495587180224984,
+      "false_positives": 25,
+      "false_negatives": 1
+    }
+  ],
+  "confusion_matrix": [
+    [
+      193,
+      23,
+      16,
+      1,
+      0,
+      13,
+      0,
+      2,
+      0
+    ],
+    [
+      27,
+      713,
+      7,
+      2,
+      0,
+      18,
+      0,
+      18,
+      4
+    ],
+    [
+      33,
+      21,
+      359,
+      3,
+      0,
+      50,
+      0,
+      40,
+      1
+    ],
+    [
+      1,
+      4,
+      3,
+      40,
+      0,
+      0,
+      0,
+      4,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      75,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      20,
+      42,
+      32,
+      9,
+      0,
+      610,
+      0,
+      166,
+      11
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      78,
+      0,
+      0
+    ],
+    [
+      5,
+      36,
+      42,
+      2,
+      1,
+      69,
+      0,
+      1011,
+      8
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      53
+    ]
+  ]
+}

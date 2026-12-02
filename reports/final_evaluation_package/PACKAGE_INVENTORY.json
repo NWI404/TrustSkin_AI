@@ -1,0 +1,212 @@
+﻿[
+    {
+        "relative_path":  "FINAL_EVALUATION_SUMMARY.md",
+        "size_bytes":  4276,
+        "sha256":  "833b6bdc10a76784932b4136864394290eb13de7dd66188b4777d18a8e04fa5a"
+    },
+    {
+        "relative_path":  "model_manifest.json",
+        "size_bytes":  3607,
+        "sha256":  "89096530733be4cae47e7888f14f3ce28517ad61ab3a17c99804e272f6d99260"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_classification_report.txt",
+        "size_bytes":  823,
+        "sha256":  "e475d2987f0caa8adcbd959d3bdf9a8d758df6f10bc38a0cbc44c7f8390da2e3"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_confusion_matrix.csv",
+        "size_bytes":  205,
+        "sha256":  "ca0f85730010b477bae276376763538f9685a29b50ef78dfa7cc9e7bfbdf489b"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_confusion_matrix.png",
+        "size_bytes":  149086,
+        "sha256":  "8a1cd159610473df441b95d6e83707ddb943e8c4103f866a600bfdf2256bd3e8"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_metrics.json",
+        "size_bytes":  5600,
+        "sha256":  "dc3f7bf11fdc1cb9ed252ae76d5c240a1bcf310e78b1836d72457aa877c92d1c"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_predictions.npz",
+        "size_bytes":  131020,
+        "sha256":  "ed715c144376b74e932921844ad9f81c8406c47fc884a4059323c2b0a5ed26ad"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_pr_curves.png",
+        "size_bytes":  169963,
+        "sha256":  "77ebb5a35e35bba0531b7bbd71e83919ad735ed2306b422268c311e18ce955e4"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_reliability.png",
+        "size_bytes":  70477,
+        "sha256":  "2b0696bb31f44f88e083bd082b7c98c7c6703244c7b55581743706f1b11238ed"
+    },
+    {
+        "relative_path":  "E04_validation\\FINAL_VALIDATION_roc_curves.png",
+        "size_bytes":  130552,
+        "sha256":  "e8dd1d54a59d08ecfdc8dd5ffb402bd40181456de10a9a365e706f8d92ebad6f"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_blur.csv",
+        "size_bytes":  1008,
+        "sha256":  "961bb0f954338d7c59b6e4b43ea764226343d4cbf5a4f33b252dc5c25004f638"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_brightness.csv",
+        "size_bytes":  982,
+        "sha256":  "2a26d00dcb0b3329a21955b57f2200dbec4acb4663d3f71e52e69b9dbce133bc"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_contrast.csv",
+        "size_bytes":  1032,
+        "sha256":  "95f6962f27dbb378bd3f05edb1fa239a025ca2454222f99837bae2df7fb69bdf"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_hue.csv",
+        "size_bytes":  1009,
+        "sha256":  "ae872a5bde079bee47b63ddec96326efb5c86d57170d21c50393cfef67dbe237"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_jpeg.csv",
+        "size_bytes":  1031,
+        "sha256":  "112bc284f5877dfcf6059447e597411437c744d0f4b5c93f75dee860ec235cc2"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_noise.csv",
+        "size_bytes":  978,
+        "sha256":  "2ab751030fc6deb27b5708e6b3da5c818f34b0e1d50d913f2cba16c302c39178"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_original.csv",
+        "size_bytes":  972,
+        "sha256":  "a824aec7bf928811e50425e489d01bdda44e232c34b854980996f3b72faab478"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\calibration_bins_saturation.csv",
+        "size_bytes":  1029,
+        "sha256":  "49b95475e581a4b0a33386527e62364ae202338de8b0825a8c19b690c2153302"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_blur.csv",
+        "size_bytes":  970,
+        "sha256":  "0b7f1319191573fd37d8d0a250e9bcd0ecb7265ba6a971fc93b61c7c102eac70"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_brightness.csv",
+        "size_bytes":  930,
+        "sha256":  "49e5db8ca430c4c449274a2233b8979d1257b890ec3a4066d8a8404ce4ddc831"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_contrast.csv",
+        "size_bytes":  920,
+        "sha256":  "1e8fa71f85ff11a144301352527c0c721b557c04a842065b98f9911a7ecd39d4"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_hue.csv",
+        "size_bytes":  951,
+        "sha256":  "b900cae36a886713f9cd6ed0fa00352f61dae1e9fc8e20f4a2cd8ffb59555728"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_jpeg.csv",
+        "size_bytes":  954,
+        "sha256":  "d827368fd4f7315120925a15b1892023ad8d7a653cfa653092d12fb284016036"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_noise.csv",
+        "size_bytes":  956,
+        "sha256":  "1c77614f635b9419faeea9193994a8972244e2dae5460beac64d99c20a157fda"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_original.csv",
+        "size_bytes":  956,
+        "sha256":  "5c371fbd3d9ecf9a60bc149ec7b23d1ba541e02b42164316a03e5907e204914f"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\classification_saturation.csv",
+        "size_bytes":  967,
+        "sha256":  "613e34f6556efb9cc324f581a9ed61d8c2b3f0d31d208e62665f9b70d3f61d0f"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_blur.png",
+        "size_bytes":  113244,
+        "sha256":  "52e99cbacff64ea6ef2966115800c080e8eb13594068ccf94fa9168383b2d46d"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_brightness.png",
+        "size_bytes":  114598,
+        "sha256":  "7b32eea1d9c2648f4ba8bbc9f6cf523d8cae9bf65ab3a5fa776911d6686490e7"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_contrast.png",
+        "size_bytes":  114576,
+        "sha256":  "be177d1e421dcc88e66db86205828c1514ee16dc671b153f80a22a008327a2c1"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_hue.png",
+        "size_bytes":  114278,
+        "sha256":  "a699e438575f4d3044a497abf78ca7fcc2a25551a8b4ad52cd1ee5723bbafe37"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_jpeg.png",
+        "size_bytes":  115754,
+        "sha256":  "9cd51decd0cd046defd1e1b9a4701c7851d0b0bbd28ff786b04c7f76a019102f"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_noise.png",
+        "size_bytes":  113668,
+        "sha256":  "21c1d4b52b5c4362f9a1a2ba18053175897b1872ae635d3016246aa598bb6058"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_original.png",
+        "size_bytes":  113766,
+        "sha256":  "7ebf7b8c9a1163bf95d0631f18b1847bf30e0861b7504b04f8916717ebeae0b7"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\confusion_saturation.png",
+        "size_bytes":  113135,
+        "sha256":  "08f65a513246b583791c5ead25f7d693ad158e2d38fa790890b21d38045e4094"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\metrics_all_conditions.csv",
+        "size_bytes":  2305,
+        "sha256":  "28985144cfbc2fc4bfa7cddd4a57aaa1773b0913b0b6e73404894e22e6177d47"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\perturbation_accuracy_comparison.png",
+        "size_bytes":  41691,
+        "sha256":  "6738c4ac98b3335a9f8d3999668ffbf1a39e6d9159e44f50431369ecbcee591e"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\perturbation_stability_summary.csv",
+        "size_bytes":  1693,
+        "sha256":  "473a1c73d52db29b1a0d5dee34527e66bc75d766f9fcacdf951a44a8c0fbf236"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\phase6_run_summary.json",
+        "size_bytes":  1717,
+        "sha256":  "5095d492294bcb85e7d497106302be9066104d5248f3447537d1a7130d0ba15b"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\prediction_stability.png",
+        "size_bytes":  40481,
+        "sha256":  "ed69b88675eeaadb85f7654b14ded4dc7fa9577cfbf8e3d019e717ef277092df"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\reliability_diagram.png",
+        "size_bytes":  59420,
+        "sha256":  "ddb27ff8262901daa4e1124b0eabb6f3dbd58eac87e8a7a502dba7b9436bf3de"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\risk_coverage_curve.png",
+        "size_bytes":  57179,
+        "sha256":  "e420f6c2cee45dac73939526c8081f88e2423414e9d216c619e70bb833c6e151"
+    },
+    {
+        "relative_path":  "Phase6_reliability_robustness\\selective_prediction_thresholds.csv",
+        "size_bytes":  525,
+        "sha256":  "4fc36c58fa15430120101bf42defed6529804c5b7d06d5d80c5c726be2a33442"
+    }
+]

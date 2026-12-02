@@ -1,0 +1,15 @@
+                      precision    recall  f1-score   support
+
+   actinic_keratosis     0.6918    0.7782    0.7324       248
+basal_cell_carcinoma     0.8488    0.9037    0.8754       789
+    benign_keratosis     0.7821    0.7081    0.7433       507
+      dermatofibroma     0.7018    0.7547    0.7273        53
+        healthy_skin     0.9494    0.9868    0.9677        76
+            melanoma     0.8026    0.6854    0.7394       890
+           monkeypox     0.9873    0.9630    0.9750        81
+               nevus     0.8147    0.8612    0.8373      1174
+     vascular_lesion     0.6795    0.9815    0.8030        54
+
+            accuracy                         0.8089      3872
+           macro avg     0.8064    0.8469    0.8223      3872
+        weighted avg     0.8096    0.8089    0.8070      3872
